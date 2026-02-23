@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prajwal Jarad | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Prajwal Jarad</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am Prajwal Jarad, a Computer Engineering student.
+            I love building web applications and solving real-world problems using technology.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-box">HTML5</div>
+            <div class="skill-box">CSS3</div>
+            <div class="skill-box">JavaScript</div>
+            <div class="skill-box">Python</div>
+            <div class="skill-box">PHP</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Attendance Management System</h3>
+            <p>
+                Developed a web-based attendance system using PHP and MySQL
+                with email notification feature.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Smart Online Voting System</h3>
+            <p>
+                Created a secure voting platform with authentication and vote counting.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact / Feedback</h2>
+
+        <form id="feedbackForm">
+            <input type="text" id="name" placeholder="Enter your name">
+            <input type="email" id="email" placeholder="Enter your email">
+            <textarea id="message" placeholder="Enter your feedback"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="successMessage"></p>
+
+        <h3>Submitted Feedback:</h3>
+        <div id="feedbackList"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Prajwal Jarad | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
